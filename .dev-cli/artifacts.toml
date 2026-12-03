@@ -1,0 +1,7 @@
+version = 1
+project_id = "c52651d2-7438-4dbc-8055-0b4e0a175614"
+mode = "archive"
+source = "specstory"
+capture = "project"
+paths = [".specstory/history", ".specstory/references"]
+export_ignore = true
